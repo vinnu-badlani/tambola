@@ -1,0 +1,56 @@
+{
+  "name": "tambola-generator",
+  "version": "1.0.0",
+  "description": "Professional Tambola/Housie ticket generator with custom background support, bulk generation, and PDF/PNG export. Perfect for kitty parties, festivals, and events.",
+  "keywords": [
+    "tambola",
+    "housie",
+    "bingo",
+    "ticket-generator",
+    "kitty-party",
+    "indian-games",
+    "party-games",
+    "tambola-cards",
+    "housie-maker",
+    "custom-tickets",
+    "bulk-generator",
+    "pdf-export"
+  ],
+  "homepage": "https://tambolagenerator.com",
+  "author": {
+    "name": "Tambola Generator Team",
+    "email": "support@tambolagenerator.com",
+    "url": "https://tambolagenerator.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/tambola-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/tambola-generator/issues",
+    "email": "support@tambolagenerator.com"
+  },
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext js,jsx",
+    "format": "prettier --write \"src/**/*.{js,jsx,css}\""
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "jspdf": "^2.5.1",
+    "html2canvas": "^1.4.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}

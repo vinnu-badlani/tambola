@@ -1,0 +1,103 @@
+.generation-mode {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.success-msg {
+  color: #28a745;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.control-group small {
+  font-size: 12px;
+  color: #666;
+  margin-top: 4px;
+  display: block;
+}
+
+.navigation-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.nav-info {
+  font-weight: bold;
+  color: #333;
+  padding: 8px 16px;
+  background: white;
+  border-radius: 6px;
+  border: 2px solid #667eea;
+}
+
+.info-box {
+  background: linear-gradient(135deg, #d4fc79 0%, #96e6a1 100%);
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.info-box h3 {
+  margin-bottom: 10px;
+  color: #155724;
+}
+
+.info-box p {
+  margin: 0;
+  color: #155724;
+}
+
+.ticket-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.ticket-preview {
+  flex: 1;
+  min-width: 300px;
+}
+
+.ticket-preview h4 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #667eea;
+}
+
+.ticket-preview table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border: 2px solid #333;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.ticket-preview td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.ticket-preview td.number {
+  background: #f8f9fa;
+  color: #333;
+}
+
+.ticket-preview td.blank {
+  background: #e9ecef;
+  color: transparent;
+}
+
+.ticket-preview tr:nth-child(even) td.number {
+  background: #e9ecef;
+}

@@ -1,0 +1,174 @@
+.mapping-mode {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 24px;
+  color: #333;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.control-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.control-row .control-group {
+  flex: 1;
+  min-width: 150px;
+}
+
+select {
+  padding: 8px 12px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  background: white;
+  cursor: pointer;
+}
+
+select:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.status {
+  display: flex;
+  gap: 20px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.status-item {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.ticket1-label {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.ticket2-label {
+  color: #007bff;
+  font-weight: bold;
+}
+
+.canvas-container {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+}
+
+.placeholder {
+  background: #f8f9fa;
+  border: 3px dashed #ddd;
+  border-radius: 12px;
+  padding: 60px;
+  text-align: center;
+  color: #666;
+  font-size: 18px;
+}
+
+.box-list {
+  max-height: 300px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.box-item {
+  padding: 8px 12px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: 'Courier New', monospace;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.box-item span {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: white;
+  font-weight: bold;
+}
+
+canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+.grid-config {
+  padding: 15px;
+  background: #e8f4f8;
+  border: 2px solid #3498db;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.grid-config h3 {
+  margin: 0 0 15px 0;
+  color: #2c3e50;
+  font-size: 16px;
+}
+
+.grid-config small {
+  display: block;
+  color: #666;
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.grid-info {
+  margin-top: 12px;
+  padding: 10px;
+  background: #fff;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.grid-info strong {
+  color: #2c3e50;
+}
+
+.grid-info em {
+  color: #e74c3c;
+  font-style: normal;
+  font-weight: 600;
+}
